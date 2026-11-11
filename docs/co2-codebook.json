@@ -1,0 +1,7 @@
+{
+  "column": "co2",
+  "title": "Annual CO₂ emissions",
+  "description": "Annual total emissions of carbon dioxide (CO₂), excluding land-use change, measured in million tonnes.",
+  "unit": "million tonnes (Mt)",
+  "source": "Global Carbon Budget (2025) [https://globalcarbonbudget.org/]"
+}

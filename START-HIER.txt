@@ -1,0 +1,23 @@
+LIKE HERO TO ZERO – START AUF DEINEM MAC
+
+1. ZIP entpacken.
+2. IntelliJ öffnen → File → Open → Ordner like-hero-to-zero wählen.
+3. Project SDK: dein installiertes Amazon Corretto 21 auswählen.
+4. Warten, bis Maven alle Bibliotheken geladen hat (Internet erforderlich).
+5. src/main/java/de/likeherotozero/HeroApplication.java öffnen.
+6. Grünes Dreieck neben main → Run HeroApplication.
+7. Im Browser http://localhost:8080 öffnen.
+
+Anmeldung:
+Benutzername: wissenschaft
+Passwort: Hero-Lokal-2026!
+
+Dein altes demo-Projekt brauchst du hierfür nicht. Falls Port 8080 belegt ist,
+stoppe dessen laufende DemoApplication.
+
+Ausführliche Anleitung: README.md
+Entwurf und Diagrammquellen: docs/ENTWURF.md
+Ausgeführte Prüfungen: docs/TESTPROTOKOLL.md
+
+Dieses Paket enthält den Java-Prototyp und Begleitdokumentation.
+Der vollständige Fallstudienbericht und die GitHub-Veröffentlichung stehen noch aus.
