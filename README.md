@@ -66,4 +66,4 @@ Ein lokales Demo-Konto; keine Kontenverwaltung, keine Freigabe, kein vollständi
 - Spring Data JPA: https://docs.spring.io/spring-data/jpa/reference/
 - H2: https://www.h2database.com/html/features.html
 
-Projektcode, Tests, Gestaltung und Dokumentationsentwürfe wurden mit ChatGPT erstellt. Nutzung und eigene Überprüfung entsprechend den geltenden IU-Regeln offenlegen.
+Nutzung und eigene Überprüfung entsprechend den geltenden IU-Regeln offenlegen.
